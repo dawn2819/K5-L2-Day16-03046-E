@@ -6,9 +6,9 @@
 
 | Vai trò | MSSV - Họ và tên | GitHub Username | Nhánh làm việc chính |
 | :--- | :--- | :--- | :--- |
-| **Lead (TV1)** | `2A202603046 - Vũ Văn Đằng` | `dawn2819` | `feat/tv1-data-manifest` *(hoặc đổi vai trò tùy thống nhất)* |
-| **Thành viên 2** | `[Điền MSSV - Họ tên]` | `[username]` | `feat/tv2-pipeline-code` |
-| **Thành viên 3** | `[Điền MSSV - Họ tên]` | `[username]` | `feat/tv3-eval-report` |
+| **Lead (TV1)** | `2A202603046 - Vũ Văn Đằng` | `dawn2819` | `feat/tv2-pipeline-code` *(hoặc đổi vai trò tùy thống nhất)* |
+| **Thành viên 2** | `2A202603096 - Đinh Hồng Hải` | `DHHai` | `feat/tv1-data-manifest` |
+| **Thành viên 3** | `2A202603093 - Bùi Thảo Linh` | `buitlinhcv-alt` | `feat/tv3-eval-report` |
 
 *(Ghi chú: Cả nhóm thống nhất xem ai nhận vai trò 1/2/3 ở dưới rồi điền tên vào bảng trên và `README.md` trước khi bắt đầu).*
 
