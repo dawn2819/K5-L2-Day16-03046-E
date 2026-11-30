@@ -1,0 +1,23 @@
+{
+  "schema": "day16-codex-v1",
+  "group_id": "03046",
+  "track": "E",
+  "status": "draft",
+  "protocol": {
+    "pool": "openimages-v7-validation-ccby2-subset",
+    "evaluation_unit": "annotation",
+    "baseline": {
+      "name": "Chỉ đổi tên lớp",
+      "seed": null
+    },
+    "proposed": {
+      "name": "Ánh xạ ngữ nghĩa, tách vùng bỏ qua và kiểm tra hình học khung bao",
+      "seed": null
+    },
+    "split_rule": "Tách tập dev và tập pool độc lập theo tác giả/phiên ảnh (Author/group_id); khóa rule trên dev trước khi chạy đánh giá trên pool.",
+    "verification_rule": "Chốt trước nhãn kỳ vọng (expected) cho các ca biên trên tập pool theo quy tắc đích trước khi chạy đối chứng và vẽ ảnh chồng box.",
+    "tolerance_px": 0,
+    "target_guideline": "Quy tắc nhãn đích v1 (xem configs/target_guideline.md): tọa độ xyxy_pixel trong [0, W] x [0, H], tối thiểu 2 lớp đích (person, car), tách vùng IsGroupOf/IsDepiction/IsInside.",
+    "box_coordinates": "xyxy_pixel"
+  }
+}
