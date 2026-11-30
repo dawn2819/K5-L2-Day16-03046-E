@@ -638,7 +638,10 @@ def main() -> int:
 
     manifest = args.manifest or (args.root / "data_manifest.csv")
     mapping = args.mapping or (args.root / "evidence" / "mapping.csv")
-    raw_anns = args.raw_annotations or (args.root / "data" / "raw" / "selected_annotations_raw.csv")
+    default_raw = args.root / "data" / "selected_annotations.csv"
+    if not default_raw.exists():
+        default_raw = args.root / "data" / "raw" / "selected_annotations_raw.csv"
+    raw_anns = args.raw_annotations or default_raw
     expected = args.expected or (args.root / "data" / "expected_edge_cases.csv")
 
     rules = load_mapping_rules(mapping)

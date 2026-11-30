@@ -1,0 +1,23 @@
+annotation_id,sample_id,method,source_class,status,target_class,ignore,width,height,x1,y1,x2,y2,reason,case_tag
+ann-084,img-09,expected,Person,review,,true,664,1024,0,490,664,799,Vùng đám đông người (IsGroupOf=1); tách thành vùng bỏ qua (ignore=true) và giữ tọa độ pixel,group_of_person
+ann-088,img-10,expected,Person,review,,true,1024,768,0,43,1024,768,"Vùng đám đông người chạm biên (IsGroupOf=1, IsTruncated=1); tách thành ignore=true và giữ tọa độ pixel",group_of_person
+ann-090,img-10,expected,Woman,blocked,,false,1024,768,,,,,"Đối tượng có IsDepiction=1 (tượng/tranh trong nhà thờ), không phải người thật ngoài đời",depiction
+ann-094,img-11,expected,Car,blocked,,false,1024,1024,,,,,Đa cờ IsDepiction=1 và IsInside=1 (hình nội thất xe trên poster); chặn khỏi tập huấn luyện,multi_flag_depiction_inside
+ann-095,img-11,expected,Car,blocked,,false,1024,1024,,,,,"Đối tượng có IsDepiction=1 (hình xe trên áp phích triển lãm), không phải ô tô thật",depiction
+ann-096,img-11,expected,Person,converted,person,false,1024,1024,0,179,52,457,"Người thật chạm biên trái x1=0 (IsTruncated=1), kích thước 52x278px >= 4px -> chuyển sang person",boundary_truncated_person
+ann-100,img-11,expected,Person,review,,true,1024,1024,806,157,1024,497,"Nhóm người đứng gần nhau (IsGroupOf=1, IsTruncated=1); tách thành ignore=true và giữ tọa độ pixel",group_of_person
+ann-111,img-13,expected,Bus,blocked,,false,1024,768,,,,,Lớp Bus ngoài phạm vi lớp đích car theo target_guideline_v1,out_of_scope_class
+ann-112,img-13,expected,Car,review,,true,1024,768,707,282,1024,512,"Nhóm xe ô tô đỗ chồng nhau (IsGroupOf=1, IsTruncated=1); tách thành ignore=true và giữ tọa độ pixel",group_of_car
+ann-123,img-15,expected,Car,blocked,,false,1024,768,,,,,Đa cờ IsInside=1 và IsGroupOf=1 (góc chụp từ trong khoang lái ô tô); ưu tiên chặn vì IsInside=1,multi_flag_group_inside
+ann-143,img-18,expected,Man,blocked,,false,1024,481,,,,,"Đối tượng lớp con Man có IsDepiction=1 (ảnh/tranh minh họa), không phải người thật",depiction
+ann-149,img-19,expected,Bus,blocked,,false,1024,681,,,,,Lớp Bus chạm biên (IsTruncated=1) ngoài phạm vi lớp đích car,out_of_scope_class
+ann-152,img-19,expected,Car,converted,car,false,1024,681,0,347,190,509,"Ô tô thật chạm biên trái x1=0, hợp lệ trong [0,W]x[0,H] (>=4px) -> chuyển trực tiếp sang car",boundary_car
+ann-155,img-19,expected,Motorcycle,blocked,,false,1024,681,,,,,Lớp Motorcycle (xe máy hai bánh) ngoài phạm vi person/car,out_of_scope_class
+ann-156,img-19,expected,Person,review,,true,1024,681,0,297,1024,559,Đám đông người đi đường (IsGroupOf=1); tách thành vùng bỏ qua (ignore=true) và giữ tọa độ pixel,group_of_person
+ann-157,img-19,expected,Taxi,converted,car,false,1024,681,0,347,190,514,"Lớp con Taxi chạm biên trái x1=0, không vi phạm cờ đặc biệt -> gộp sang lớp đích car",subclass_taxi_boundary
+ann-158,img-19,expected,Taxi,blocked,,false,1024,681,,,,,Lớp Taxi có cờ IsInside=1 (góc nhìn từ bên trong); chặn theo target_guideline_v1,inside_view
+ann-160,img-20,expected,Bicycle,blocked,,false,1024,682,,,,,Lớp Bicycle (kèm IsGroupOf=1) ngoài phạm vi lớp đích; chặn theo quy tắc lớp,out_of_scope_group
+ann-164,img-20,expected,Person,blocked,,false,1024,682,,,,,"Đối tượng có IsDepiction=1 (ảnh in trên biển hiệu cửa hàng), không phải người thật",depiction
+ann-165,img-20,expected,Woman,converted,person,false,1024,682,110,355,281,682,"Lớp con Woman bị cắt biên dưới y2=682=H (IsTruncated=1), hợp lệ -> gộp sang lớp đích person",boundary_truncated_person
+ann-170,img-21,expected,Woman,review,,true,683,1024,541,616,683,908,"Nhóm lớp con Woman (IsGroupOf=1, IsTruncated=1); ưu tiên cờ IsGroupOf -> review + ignore=true",group_of_subclass
+ann-175,img-22,expected,Person,blocked,,false,1024,768,,,,,"Đa cờ IsGroupOf=1, IsDepiction=1, IsInside=1 (nhóm tượng nhỏ trong tủ kính); ưu tiên chặn vì không phải người thật",multi_flag_all

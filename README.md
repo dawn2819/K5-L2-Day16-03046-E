@@ -7,7 +7,7 @@ Chuyển nhãn sang quy tắc của bộ dữ liệu đích và kiểm tra cả 
 - **Group ID:** `03046`
 - **Tên nhóm:** `heheheheh`
 - **Nhóm trưởng (Lead):** `2A202603046 - Vũ Văn Đằng`
-- **Thành viên 2:** `[Điền MSSV - Họ và tên]`
+- **Thành viên 2 (Công việc 1):** `2A202603096 - Đinh Hồng Hải` (`DHHai313`)
 - **Thành viên 3:** `[Điền MSSV - Họ và tên]`
 - **Kho lưu trữ (GitHub):** [dawn2819/K5-L2-Day16-03046-E](https://github.com/dawn2819/K5-L2-Day16-03046-E)
 
@@ -84,7 +84,35 @@ K5-L2-Day16-03046-E/
 
 ### Dữ liệu và quyền sử dụng
 
-[TV1 điền: Nêu lý do chọn Open Images V7 Validation (CC BY 4.0 cho annotations, CC BY 2.0 cho ảnh gốc), cách chia tập `dev` và `pool` độc lập theo `Author`/`group_id` để không làm lộ nhãn tập kiểm tra, số ảnh/nhãn ở mỗi tập, quy trình kiểm quyền trong `data_manifest.csv` và các giới hạn.]
+1. **Nguồn dữ liệu và lý do lựa chọn**
+   - Nhóm sử dụng tập con lấy từ **Open Images Dataset V7 (Validation Split)** vì bộ dữ liệu công khai minh bạch thông tin giấy phép theo từng ảnh, cung cấp tọa độ khung bao chuẩn hóa `[0, 1]` cùng đầy đủ cờ ngữ nghĩa đặc trưng của ca biên thực tế (`IsOccluded`, `IsTruncated`, `IsGroupOf`, `IsDepiction`, `IsInside`) và siêu dữ liệu góc xoay (`Rotation`).
+   - **Giấy phép:** Nhãn khung bao (`validation-annotations-bbox.csv`) và siêu dữ liệu ảnh (`validation-images-with-rotation.csv`) phát hành theo **CC BY 4.0**; toàn bộ 22 ảnh gốc được chọn trong `data/selected/` đều xác minh có giấy phép **CC BY 2.0** (`https://creativecommons.org/licenses/by/2.0/`), cho phép lưu trữ và chia sẻ lại trong kho bài nộp (`rights_status=allowed`, `share_allowed=yes`, `approved_use=lab`).
+
+2. **Quy trình chọn mẫu và tách tập chống rò rỉ (`dev` vs `pool`)**
+   - Tập mẫu được lấy tái lập bằng lệnh:
+     `python src/fetch_openimages_sample.py --dev-images 7 --pool-images 15 --checked-by 2A202603096-DinhHongHai` (cố định `seed=16`), lọc trên 12 lớp nguồn thuộc nhóm người và phương tiện (`Person`, `Man`, `Woman`, `Boy`, `Girl`, `Car`, `Taxi`, `Van`, `Truck`, `Bus`, `Bicycle`, `Motorcycle`), ưu tiên các ảnh có nhiều cờ ngữ nghĩa biên và nhiều lớp khác nhau.
+   - Để chống rò rỉ bối cảnh/người chụp giữa tập phát triển và tập đánh giá, cột `Author` trong siêu dữ liệu Open Images được lọc bỏ giá trị `unknown`, loại trùng theo từng tác giả rồi băm SHA-256 (8 ký tự đầu) thành `group_id` (`author-<8hex>`) trong [data_manifest.csv](data_manifest.csv). Toàn bộ **22 ảnh thuộc 22 `group_id` hoàn toàn phân biệt** (0 tác giả trùng nhau giữa `dev` và `pool`).
+
+3. **Thống kê số ảnh và số nhãn ở từng tập**
+
+   | Tập (`role`) | Số ảnh | Số `group_id` duy nhất | Tổng số nhãn (box) | `IsGroupOf=1` | `IsDepiction=1` | `IsInside=1` | `IsTruncated=1` |
+   | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+   | `dev` (`img-01`..`img-07`) | 7 | 7 | 71 | 9 | 9 | 2 | 31 |
+   | `pool` (`img-08`..`img-22`) | 15 | 15 | 104 | 15 | 33 | 9 | 40 |
+   | **Tổng cộng** | **22** | **22** | **175** | **24** | **42** | **11** | **71** |
+
+   - **Phân bố theo lớp nguồn (`dev` / `pool`):** `Man` (27 / 24), `Woman` (17 / 21), `Person` (12 / 25), `Girl` (9 / 15), `Boy` (5 / 0), `Car` (0 / 10), `Bus` (1 / 4), `Taxi` (0 / 3), `Bicycle` (0 / 1), `Motorcycle` (0 / 1).
+   - Danh sách 175 nhãn thô gọn (đã gán mã định danh tất định `ann-001`..`ann-175`, không chứa file CSV gốc dung lượng lớn) được lưu tại [data/selected_annotations.csv](data/selected_annotations.csv) để phục vụ bước chạy pipeline của TV2.
+
+4. **Quy trình kiểm quyền, toàn vẹn tệp và chốt quy tắc / ca biên độc lập**
+   - Từng ảnh trong `data/selected/` được kiểm tra trực tiếp `License`, `OriginalLandingURL`, tính mã băm `SHA-256` (`checksum`), ghi ngày kiểm quyền (`2026-11-30`) và người kiểm quyền (`2A202603096-DinhHongHai`) trong [data_manifest.csv](data_manifest.csv). Kiểm tra EXIF và siêu dữ liệu xoay cho thấy 20/22 ảnh có `rotation=0`; 2 ảnh khuyết giá trị `Rotation` trong metadata (`img-07` ở `dev`, `img-10` ở `pool`) đã được kiểm tra trực quan xác nhận đúng hướng thẳng đứng (`exif_transpose;rotation=missing_verified_upright`).
+   - Bảng quy tắc ánh xạ phiên bản `v1` được khóa tại [evidence/mapping.csv](evidence/mapping.csv): 7 lớp nguồn ánh xạ sang 2 lớp đích (`Person`, `Man`, `Woman`, `Boy`, `Girl` $\rightarrow$ `person`; `Car`, `Taxi` $\rightarrow$ `car`), 1 lớp gần nghĩa giữ kiểm duyệt (`Van` $\rightarrow$ `review`), và 4 lớp ngoài phạm vi bị chặn (`Truck`, `Bus`, `Bicycle`, `Motorcycle` $\rightarrow$ `blocked`).
+   - Dựa hoàn toàn vào [configs/target_guideline.md](configs/target_guideline.md) và [evidence/mapping.csv](evidence/mapping.csv), **22 ca biên trên 10 ảnh thuộc `pool`** đã được chốt độc lập `method=expected` trước khi chạy `proposed` (gồm **4** ca `converted` chạm biên/lớp con, **6** ca `review` với `ignore=true` giữ tọa độ vùng đám đông `IsGroupOf=1`, và **12** ca `blocked` cho lớp ngoài phạm vi, `IsDepiction=1`, `IsInside=1` và ca chồng đa cờ), lưu tại [data/expected_edge_cases.csv](data/expected_edge_cases.csv) và đưa sẵn phần `expected` vào [evidence/annotations.csv](evidence/annotations.csv).
+
+5. **Giới hạn của tập dữ liệu**
+   - Quy mô mẫu ở mức nhỏ (22 ảnh, 175 nhãn) để đảm bảo rà soát bản quyền và chốt đáp án ca biên thủ công kỹ lưỡng, không đại diện cho toàn bộ phân bố Open Images V7.
+   - Do chọn mẫu tự động theo `seed=16` và ưu tiên mật độ cờ ngữ nghĩa, tập `dev` hiện không có nhãn `Car`, `Taxi` hay `Van` (các lớp `Car`/`Taxi` tập trung ở `pool`, còn `Van`/`Truck` không xuất hiện trong 22 ảnh này); vì vậy TV2 cần tuân thủ đúng bảng quy tắc khóa ở [evidence/mapping.csv](evidence/mapping.csv) và bổ sung unit test cho các lớp phương tiện này.
+   - Trong 104 nhãn thực của `pool`, không có hộp nào vượt ngoài `[0, 1]` hoặc nhỏ hơn `4 px` (kích thước tối thiểu thực tế là `19 × 37 px`), nhưng có tới 45/104 hộp chạm đúng biên ảnh (`0`, `W` hoặc `H`); các ca hộp suy biến `< 4 px` hay lố biên cần được kiểm chứng bổ sung bằng unit test tổng hợp.
 
 ### Cài đặt và chạy lại
 
@@ -123,6 +151,6 @@ K5-L2-Day16-03046-E/
 
 ### Demo và đóng góp
 
-- **2A202603046 - Vũ Văn Đằng (Lead):** [Điền phần việc cụ thể đã thực hiện, bước đã demo, lời giải thích ca sai.]
-- **[MSSV - Thành viên 2]:** [Điền phần việc cụ thể đã thực hiện, bước đã demo, lời giải thích ca sai.]
+- **2A202603046 - Vũ Văn Đằng (Lead — Công việc 2):** Thiết lập khung repo nhóm `03046`, xây dựng `src/convert_labels.py` (`baseline`, `proposed`, `ablation`, `render_overlays`), `src/validate_submission.py`, 12 unit tests (`pytest`), chạy khóa pipeline 1 lần trên `pool` (`evidence/annotations.csv`), ablation trên `dev` (`evidence/ablation_summary.csv`), xuất 5 ảnh đối chiếu (`outputs/overlays/`) và viết mục *Cài đặt và chạy lại*. *(Demo: chạy lệnh `python -m src.convert_labels` + `pytest`; giải thích ca sai `ann-160` do thứ tự ưu tiên cờ `IsGroupOf` trước quy tắc chặn lớp `Bicycle`, và khác biệt quy ước cột `ignore`/tọa độ ở các ca `blocked`).*
+- **2A202603096 - Đinh Hồng Hải (Thành viên 2 — Công việc 1):** Thực hiện tải và kiểm quyền 22 ảnh Open Images V7 Validation (CC BY 2.0, chia 7 `dev` / 15 `pool` độc lập theo 22 `group_id` tác giả), hoàn thiện `data_manifest.csv`, khóa bảng quy tắc ánh xạ `evidence/mapping.csv` (v1), trích xuất `data/selected_annotations.csv`, chốt độc lập 22 ca biên `method=expected` trên `pool` (`data/expected_edge_cases.csv` & `evidence/annotations.csv`) và viết mục *Dữ liệu và quyền sử dụng*.
 - **[MSSV - Thành viên 3]:** [Điền phần việc cụ thể đã thực hiện, bước đã demo, lời giải thích ca sai.]

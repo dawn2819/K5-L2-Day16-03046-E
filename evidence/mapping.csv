@@ -1,1 +1,13 @@
 source_class,target_class,action,rule,version
+Person,person,converted,"Chuyển trực tiếp lớp Person sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",v1
+Man,person,converted,"Gộp lớp con Man sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",v1
+Woman,person,converted,"Gộp lớp con Woman sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",v1
+Boy,person,converted,"Gộp lớp con Boy sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",v1
+Girl,person,converted,"Gộp lớp con Girl sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",v1
+Car,car,converted,"Chuyển trực tiếp lớp Car sang car khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",v1
+Taxi,car,converted,"Gộp lớp con Taxi (ô tô chở khách) sang car khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",v1
+Van,,review,"Lớp gần nghĩa (xe minivan chở khách hay xe tải van); giữ trạng thái review để kiểm duyệt lại theo target_guideline_v1",v1
+Truck,,blocked,"Xe tải hạng nặng không thuộc phạm vi ô tô con chở khách (car) theo target_guideline_v1",v1
+Bus,,blocked,"Xe buýt công cộng không thuộc phạm vi ô tô con chở khách (car) theo target_guideline_v1",v1
+Bicycle,,blocked,"Xe đạp hai bánh ngoài danh mục lớp đích (person, car) theo target_guideline_v1",v1
+Motorcycle,,blocked,"Xe máy hai bánh ngoài danh mục lớp đích (person, car) theo target_guideline_v1",v1
