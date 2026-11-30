@@ -88,7 +88,26 @@ K5-L2-Day16-03046-E/
 
 ### Cài đặt và chạy lại
 
-[TV2 điền: Ghi phiên bản Python & thư viện trong `requirements.txt`, lệnh chạy lại từng bước (`pip install -r requirements.txt`, chạy script tải mẫu, chạy chuyển đổi, chạy `python src/validate_submission.py`, chạy `pytest`) và cấu hình đã dùng.]
+- **Môi trường kiểm thử thực tế:** `Python 3.14.0`, `pandas 3.1.1`, `pillow 12.3.0`, `matplotlib 3.11.2`, `httpx 0.28.1`, `pytest 9.2.0` (khai báo tối thiểu trong `requirements.txt`, chạy hoàn toàn trên CPU, không dùng mô hình nặng và chạy tất định `seed: null`).
+- **Cài đặt thư viện:**
+  ```bash
+  pip install -r requirements.txt
+  ```
+- **Chạy lại từng bước (Demo tái tạo kết quả 1 lệnh):**
+  1. *(TV1 đã thực hiện khi chuẩn bị kho mẫu)* Tải metadata Open Images V7 Validation & lọc mẫu CC BY tách `dev`/`pool` theo tác giả:
+     ```bash
+     python -m src.fetch_openimages_sample --dev-images 7 --pool-images 15
+     ```
+  2. Chạy pipeline chuyển nhãn (`baseline`, `proposed` trên `pool`), chạy phân tích thành phần (`ablation` trên `dev`) và vẽ tối đa 5 ảnh chồng box (`share_allowed=yes`) vào `outputs/overlays/`:
+     ```bash
+     python -m src.convert_labels --tolerance-px 0 --min-box-px 4 --max-overlays 5
+     ```
+  3. Kiểm tra hợp lệ toàn bộ bảng CSV/JSON, UTF-8 và quy tắc chống rò rỉ `dev`/`pool`:
+     ```bash
+     python -m src.validate_submission
+     python -m pytest -v
+     ```
+- **Cấu hình mặc định đã khóa trên `dev`:** `tolerance_px = 0`, `min_box_px = 4`, `min_area_keep_ratio = 0.5`, tách cờ `IsGroupOf=1` $\rightarrow$ `review (ignore=true)` và `IsDepiction=1` / `IsInside=1` $\rightarrow$ `blocked (ignore=true)`.
 
 ### Đối chứng và kết quả
 
