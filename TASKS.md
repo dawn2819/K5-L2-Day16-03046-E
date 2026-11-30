@@ -6,8 +6,8 @@
 
 | Vai trò | MSSV - Họ và tên | GitHub Username | Nhánh làm việc chính |
 | :--- | :--- | :--- | :--- |
-| **Lead (TV1)** | `2A202603046 - Vũ Văn Đằng` | `dawn2819` | `feat/tv1-data-manifest` *(hoặc đổi vai trò tùy thống nhất)* |
-| **Thành viên 2** | `[Điền MSSV - Họ tên]` | `[username]` | `feat/tv2-pipeline-code` |
+| **Lead** | `2A202603046 - Vũ Văn Đằng` | `dawn2819` | `feat/tv2-pipeline-code` *(hoặc đổi vai trò với TV3 tùy thống nhất)* |
+| **Thành viên 2 (Công việc 1)** | `2A202603096 - Đinh Hồng Hải` | `DHHai313` | `feat/tv1-data-manifest` |
 | **Thành viên 3** | `[Điền MSSV - Họ tên]` | `[username]` | `feat/tv3-eval-report` |
 
 *(Ghi chú: Cả nhóm thống nhất xem ai nhận vai trò 1/2/3 ở dưới rồi điền tên vào bảng trên và `README.md` trước khi bắt đầu).*
@@ -31,12 +31,12 @@
   - File chốt `expected` cho ca biên (ví dụ `data/expected_edge_cases.csv` hoặc điền phần `expected` vào `evidence/annotations.csv`)
   - Mục **Dữ liệu và quyền sử dụng** trong `README.md`
 - **Checklist hoàn thành:**
-  - [ ] Chạy `python src/fetch_openimages_sample.py` (hoặc script chọn mẫu) để lấy ~20–25 ảnh từ Open Images V7 Validation.
-  - [ ] Tách `role=dev` (khoảng 6–8 ảnh) và `role=pool` (khoảng 12–17 ảnh) sao cho **không có cùng `group_id` (`Author`) xuất hiện ở cả hai tập**.
-  - [ ] Kiểm tra kỹ giấy phép từng ảnh (`CC BY 2.0`), điền đủ `data_manifest.csv` (lưu ý `group_id` trong manifest là mã tác giả/cảnh, không phải `03046`).
-  - [ ] Điền đầy đủ `evidence/mapping.csv` (ít nhất 2 lớp đích: `person`, `car` + các lớp `review`/`blocked`).
-  - [ ] Chốt trước đáp án `method=expected` và `case_tag` cho tối thiểu 10–15 ca biên trên `pool` (độc lập trước khi chạy `proposed`).
-  - [ ] Viết mục **Dữ liệu và quyền sử dụng** trong `README.md`.
+  - [x] Chạy `python src/fetch_openimages_sample.py` (hoặc script chọn mẫu) để lấy ~20–25 ảnh từ Open Images V7 Validation.
+  - [x] Tách `role=dev` (khoảng 6–8 ảnh) và `role=pool` (khoảng 12–17 ảnh) sao cho **không có cùng `group_id` (`Author`) xuất hiện ở cả hai tập**.
+  - [x] Kiểm tra kỹ giấy phép từng ảnh (`CC BY 2.0`), điền đủ `data_manifest.csv` (lưu ý `group_id` trong manifest là mã tác giả/cảnh, không phải `03046`).
+  - [x] Điền đầy đủ `evidence/mapping.csv` (ít nhất 2 lớp đích: `person`, `car` + các lớp `review`/`blocked`).
+  - [x] Chốt trước đáp án `method=expected` và `case_tag` cho tối thiểu 10–15 ca biên trên `pool` (độc lập trước khi chạy `proposed`).
+  - [x] Viết mục **Dữ liệu và quyền sử dụng** trong `README.md`.
 
 ---
 
