@@ -1,0 +1,6 @@
+variant,split,tolerance_px,total_boxes,converted_count,review_count,blocked_count,ignore_count,out_of_bounds_count,degenerate_count,expected_matched,expected_total,expected_match_rate
+baseline,dev,0,71,71,0,0,0,0,0,0,0,N/A
+only_semantic,dev,0,71,57,2,12,13,0,0,0,0,N/A
+only_geometry,dev,0,71,71,0,0,0,0,0,0,0,N/A
+proposed_tol0,dev,0,71,57,2,12,13,0,0,0,0,N/A
+proposed_tol2,dev,2,71,57,2,12,13,0,0,0,0,N/A

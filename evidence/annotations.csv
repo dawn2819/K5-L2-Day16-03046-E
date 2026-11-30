@@ -1,1 +1,231 @@
 annotation_id,sample_id,method,source_class,status,target_class,ignore,width,height,x1,y1,x2,y2,reason,case_tag
+ann-072,img-08,baseline,Man,converted,person,false,1024,683,0,151,26,201,Naive class rename only,
+ann-072,img-08,proposed,Man,blocked,,true,1024,683,0,151,26,201,IsDepiction=1: non-physical depiction blocked,
+ann-073,img-08,baseline,Man,converted,person,false,1024,683,65,163,112,204,Naive class rename only,
+ann-073,img-08,proposed,Man,blocked,,true,1024,683,65,163,112,204,IsDepiction=1: non-physical depiction blocked,
+ann-074,img-08,baseline,Man,converted,person,false,1024,683,526,141,705,542,Naive class rename only,
+ann-074,img-08,proposed,Man,converted,person,false,1024,683,526,141,705,542,"Gộp lớp con Man sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-075,img-08,baseline,Person,converted,person,false,1024,683,0,142,1024,544,Naive class rename only,
+ann-075,img-08,proposed,Person,blocked,,true,1024,683,0,142,1024,544,IsDepiction=1: non-physical depiction blocked,
+ann-076,img-08,baseline,Woman,converted,person,false,1024,683,403,172,574,532,Naive class rename only,
+ann-076,img-08,proposed,Woman,converted,person,false,1024,683,403,172,574,532,"Gộp lớp con Woman sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-077,img-09,baseline,Girl,converted,person,false,664,1024,39,518,58,563,Naive class rename only,
+ann-077,img-09,proposed,Girl,blocked,,true,664,1024,39,518,58,563,IsDepiction=1: non-physical depiction blocked,
+ann-078,img-09,baseline,Man,converted,person,false,664,1024,0,609,25,665,Naive class rename only,
+ann-078,img-09,proposed,Man,converted,person,false,664,1024,0,609,25,665,"Gộp lớp con Man sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-079,img-09,baseline,Man,converted,person,false,664,1024,0,621,46,676,Naive class rename only,
+ann-079,img-09,proposed,Man,converted,person,false,664,1024,0,621,46,676,"Gộp lớp con Man sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-080,img-09,baseline,Man,converted,person,false,664,1024,10,557,49,619,Naive class rename only,
+ann-080,img-09,proposed,Man,converted,person,false,664,1024,10,557,49,619,"Gộp lớp con Man sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-081,img-09,baseline,Man,converted,person,false,664,1024,54,615,85,676,Naive class rename only,
+ann-081,img-09,proposed,Man,converted,person,false,664,1024,54,615,85,676,"Gộp lớp con Man sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-082,img-09,baseline,Man,converted,person,false,664,1024,152,542,182,579,Naive class rename only,
+ann-082,img-09,proposed,Man,converted,person,false,664,1024,152,542,182,579,"Gộp lớp con Man sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-083,img-09,baseline,Man,converted,person,false,664,1024,170,64,387,579,Naive class rename only,
+ann-083,img-09,proposed,Man,converted,person,false,664,1024,170,64,387,579,"Gộp lớp con Man sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-084,img-09,baseline,Person,converted,person,false,664,1024,0,490,664,799,Naive class rename only,group_of_person
+ann-084,img-09,proposed,Person,review,,true,664,1024,0,490,664,799,IsGroupOf=1: crowd/group region marked ignore,group_of_person
+ann-084,img-09,expected,Person,review,,true,664,1024,0,490,664,799,Vùng đám đông người (IsGroupOf=1); tách thành vùng bỏ qua (ignore=true) và giữ tọa độ pixel,group_of_person
+ann-085,img-10,baseline,Man,converted,person,false,1024,768,334,264,834,768,Naive class rename only,
+ann-085,img-10,proposed,Man,converted,person,false,1024,768,334,264,834,768,"Gộp lớp con Man sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-086,img-10,baseline,Man,converted,person,false,1024,768,354,323,978,768,Naive class rename only,
+ann-086,img-10,proposed,Man,converted,person,false,1024,768,354,323,978,768,"Gộp lớp con Man sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-087,img-10,baseline,Man,converted,person,false,1024,768,773,266,973,590,Naive class rename only,
+ann-087,img-10,proposed,Man,converted,person,false,1024,768,773,266,973,590,"Gộp lớp con Man sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-088,img-10,baseline,Person,converted,person,false,1024,768,0,43,1024,768,Naive class rename only,group_of_person
+ann-088,img-10,proposed,Person,review,,true,1024,768,0,43,1024,768,IsGroupOf=1: crowd/group region marked ignore,group_of_person
+ann-088,img-10,expected,Person,review,,true,1024,768,0,43,1024,768,"Vùng đám đông người chạm biên (IsGroupOf=1, IsTruncated=1); tách thành ignore=true và giữ tọa độ pixel",group_of_person
+ann-089,img-10,baseline,Woman,converted,person,false,1024,768,0,293,146,766,Naive class rename only,
+ann-089,img-10,proposed,Woman,converted,person,false,1024,768,0,293,146,766,"Gộp lớp con Woman sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-090,img-10,baseline,Woman,converted,person,false,1024,768,115,59,251,408,Naive class rename only,depiction
+ann-090,img-10,proposed,Woman,blocked,,true,1024,768,115,59,251,408,IsDepiction=1: non-physical depiction blocked,depiction
+ann-090,img-10,expected,Woman,blocked,,false,1024,768,,,,,"Đối tượng có IsDepiction=1 (tượng/tranh trong nhà thờ), không phải người thật ngoài đời",depiction
+ann-091,img-10,baseline,Woman,converted,person,false,1024,768,130,352,405,766,Naive class rename only,
+ann-091,img-10,proposed,Woman,converted,person,false,1024,768,130,352,405,766,"Gộp lớp con Woman sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-092,img-10,baseline,Woman,converted,person,false,1024,768,150,251,411,590,Naive class rename only,
+ann-092,img-10,proposed,Woman,converted,person,false,1024,768,150,251,411,590,"Gộp lớp con Woman sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-093,img-11,baseline,Car,converted,car,false,1024,1024,24,298,1009,767,Naive class rename only,
+ann-093,img-11,proposed,Car,converted,car,false,1024,1024,24,298,1009,767,"Chuyển trực tiếp lớp Car sang car khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-094,img-11,baseline,Car,converted,car,false,1024,1024,386,68,547,198,Naive class rename only,multi_flag_depiction_inside
+ann-094,img-11,proposed,Car,blocked,,true,1024,1024,386,68,547,198,IsInside=1: inside-object viewpoint blocked,multi_flag_depiction_inside
+ann-094,img-11,expected,Car,blocked,,false,1024,1024,,,,,Đa cờ IsDepiction=1 và IsInside=1 (hình nội thất xe trên poster); chặn khỏi tập huấn luyện,multi_flag_depiction_inside
+ann-095,img-11,baseline,Car,converted,car,false,1024,1024,664,78,786,220,Naive class rename only,depiction
+ann-095,img-11,proposed,Car,blocked,,true,1024,1024,664,78,786,220,IsDepiction=1: non-physical depiction blocked,depiction
+ann-095,img-11,expected,Car,blocked,,false,1024,1024,,,,,"Đối tượng có IsDepiction=1 (hình xe trên áp phích triển lãm), không phải ô tô thật",depiction
+ann-096,img-11,baseline,Person,converted,person,false,1024,1024,0,179,52,457,Naive class rename only,boundary_truncated_person
+ann-096,img-11,proposed,Person,converted,person,false,1024,1024,0,179,52,457,"Chuyển trực tiếp lớp Person sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",boundary_truncated_person
+ann-096,img-11,expected,Person,converted,person,false,1024,1024,0,179,52,457,"Người thật chạm biên trái x1=0 (IsTruncated=1), kích thước 52x278px >= 4px -> chuyển sang person",boundary_truncated_person
+ann-097,img-11,baseline,Person,converted,person,false,1024,1024,76,172,170,353,Naive class rename only,
+ann-097,img-11,proposed,Person,converted,person,false,1024,1024,76,172,170,353,"Chuyển trực tiếp lớp Person sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-098,img-11,baseline,Person,converted,person,false,1024,1024,433,102,518,194,Naive class rename only,
+ann-098,img-11,proposed,Person,blocked,,true,1024,1024,433,102,518,194,IsInside=1: inside-object viewpoint blocked,
+ann-099,img-11,baseline,Person,converted,person,false,1024,1024,684,189,780,429,Naive class rename only,
+ann-099,img-11,proposed,Person,converted,person,false,1024,1024,684,189,780,429,"Chuyển trực tiếp lớp Person sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-100,img-11,baseline,Person,converted,person,false,1024,1024,806,157,1024,497,Naive class rename only,group_of_person
+ann-100,img-11,proposed,Person,review,,true,1024,1024,806,157,1024,497,IsGroupOf=1: crowd/group region marked ignore,group_of_person
+ann-100,img-11,expected,Person,review,,true,1024,1024,806,157,1024,497,"Nhóm người đứng gần nhau (IsGroupOf=1, IsTruncated=1); tách thành ignore=true và giữ tọa độ pixel",group_of_person
+ann-101,img-12,baseline,Girl,converted,person,false,1024,768,40,154,546,766,Naive class rename only,
+ann-101,img-12,proposed,Girl,converted,person,false,1024,768,40,154,546,766,"Gộp lớp con Girl sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-102,img-12,baseline,Girl,converted,person,false,1024,768,880,294,965,405,Naive class rename only,
+ann-102,img-12,proposed,Girl,converted,person,false,1024,768,880,294,965,405,"Gộp lớp con Girl sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-103,img-12,baseline,Man,converted,person,false,1024,768,0,56,83,197,Naive class rename only,
+ann-103,img-12,proposed,Man,blocked,,true,1024,768,0,56,83,197,IsDepiction=1: non-physical depiction blocked,
+ann-104,img-12,baseline,Man,converted,person,false,1024,768,53,214,192,389,Naive class rename only,
+ann-104,img-12,proposed,Man,converted,person,false,1024,768,53,214,192,389,"Gộp lớp con Man sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-105,img-12,baseline,Man,converted,person,false,1024,768,157,59,272,210,Naive class rename only,
+ann-105,img-12,proposed,Man,converted,person,false,1024,768,157,59,272,210,"Gộp lớp con Man sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-106,img-12,baseline,Man,converted,person,false,1024,768,422,0,1000,766,Naive class rename only,
+ann-106,img-12,proposed,Man,converted,person,false,1024,768,422,0,1000,766,"Gộp lớp con Man sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-107,img-12,baseline,Man,converted,person,false,1024,768,918,285,1022,440,Naive class rename only,
+ann-107,img-12,proposed,Man,converted,person,false,1024,768,918,285,1022,440,"Gộp lớp con Man sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-108,img-12,baseline,Person,converted,person,false,1024,768,0,0,1024,768,Naive class rename only,
+ann-108,img-12,proposed,Person,review,,true,1024,768,0,0,1024,768,IsGroupOf=1: crowd/group region marked ignore,
+ann-109,img-12,baseline,Woman,converted,person,false,1024,768,42,149,549,768,Naive class rename only,
+ann-109,img-12,proposed,Woman,converted,person,false,1024,768,42,149,549,768,"Gộp lớp con Woman sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-110,img-12,baseline,Woman,converted,person,false,1024,768,882,296,970,408,Naive class rename only,
+ann-110,img-12,proposed,Woman,converted,person,false,1024,768,882,296,970,408,"Gộp lớp con Woman sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-111,img-13,baseline,Bus,converted,Bus,false,1024,768,243,141,968,603,Naive class rename only,out_of_scope_class
+ann-111,img-13,proposed,Bus,blocked,,false,1024,768,243,141,968,603,Xe buýt công cộng không thuộc phạm vi ô tô con chở khách (car) theo target_guideline_v1,out_of_scope_class
+ann-111,img-13,expected,Bus,blocked,,false,1024,768,,,,,Lớp Bus ngoài phạm vi lớp đích car theo target_guideline_v1,out_of_scope_class
+ann-112,img-13,baseline,Car,converted,car,false,1024,768,707,282,1024,512,Naive class rename only,group_of_car
+ann-112,img-13,proposed,Car,review,,true,1024,768,707,282,1024,512,IsGroupOf=1: crowd/group region marked ignore,group_of_car
+ann-112,img-13,expected,Car,review,,true,1024,768,707,282,1024,512,"Nhóm xe ô tô đỗ chồng nhau (IsGroupOf=1, IsTruncated=1); tách thành ignore=true và giữ tọa độ pixel",group_of_car
+ann-113,img-13,baseline,Man,converted,person,false,1024,768,14,274,64,405,Naive class rename only,
+ann-113,img-13,proposed,Man,converted,person,false,1024,768,14,274,64,405,"Gộp lớp con Man sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-114,img-13,baseline,Man,converted,person,false,1024,768,154,186,218,339,Naive class rename only,
+ann-114,img-13,proposed,Man,blocked,,true,1024,768,154,186,218,339,IsDepiction=1: non-physical depiction blocked,
+ann-115,img-13,baseline,Person,converted,person,false,1024,768,64,250,197,555,Naive class rename only,
+ann-115,img-13,proposed,Person,converted,person,false,1024,768,64,250,197,555,"Chuyển trực tiếp lớp Person sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-116,img-14,baseline,Girl,converted,person,false,1024,768,0,354,398,766,Naive class rename only,
+ann-116,img-14,proposed,Girl,blocked,,true,1024,768,0,354,398,766,IsDepiction=1: non-physical depiction blocked,
+ann-117,img-14,baseline,Girl,converted,person,false,1024,768,8,0,325,382,Naive class rename only,
+ann-117,img-14,proposed,Girl,blocked,,true,1024,768,8,0,325,382,IsDepiction=1: non-physical depiction blocked,
+ann-118,img-14,baseline,Girl,converted,person,false,1024,768,251,0,795,766,Naive class rename only,
+ann-118,img-14,proposed,Girl,blocked,,true,1024,768,251,0,795,766,IsDepiction=1: non-physical depiction blocked,
+ann-119,img-14,baseline,Girl,converted,person,false,1024,768,512,45,1022,766,Naive class rename only,
+ann-119,img-14,proposed,Girl,blocked,,true,1024,768,512,45,1022,766,IsDepiction=1: non-physical depiction blocked,
+ann-120,img-14,baseline,Person,converted,person,false,1024,768,0,0,1024,768,Naive class rename only,
+ann-120,img-14,proposed,Person,review,,true,1024,768,0,0,1024,768,IsGroupOf=1: crowd/group region marked ignore,
+ann-121,img-14,baseline,Woman,converted,person,false,1024,768,251,0,798,766,Naive class rename only,
+ann-121,img-14,proposed,Woman,blocked,,true,1024,768,251,0,798,766,IsDepiction=1: non-physical depiction blocked,
+ann-122,img-14,baseline,Woman,converted,person,false,1024,768,510,51,1022,766,Naive class rename only,
+ann-122,img-14,proposed,Woman,blocked,,true,1024,768,510,51,1022,766,IsDepiction=1: non-physical depiction blocked,
+ann-123,img-15,baseline,Car,converted,car,false,1024,768,0,2,1024,768,Naive class rename only,multi_flag_group_inside
+ann-123,img-15,proposed,Car,blocked,,true,1024,768,0,2,1024,768,IsInside=1: inside-object viewpoint blocked,multi_flag_group_inside
+ann-123,img-15,expected,Car,blocked,,false,1024,768,,,,,Đa cờ IsInside=1 và IsGroupOf=1 (góc chụp từ trong khoang lái ô tô); ưu tiên chặn vì IsInside=1,multi_flag_group_inside
+ann-124,img-15,baseline,Car,converted,car,false,1024,768,181,38,358,154,Naive class rename only,
+ann-124,img-15,proposed,Car,converted,car,false,1024,768,181,38,358,154,"Chuyển trực tiếp lớp Car sang car khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-125,img-15,baseline,Car,converted,car,false,1024,768,410,2,555,147,Naive class rename only,
+ann-125,img-15,proposed,Car,converted,car,false,1024,768,410,2,555,147,"Chuyển trực tiếp lớp Car sang car khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-126,img-15,baseline,Man,converted,person,false,1024,768,106,0,192,155,Naive class rename only,
+ann-126,img-15,proposed,Man,converted,person,false,1024,768,106,0,192,155,"Gộp lớp con Man sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-127,img-15,baseline,Man,converted,person,false,1024,768,322,0,382,149,Naive class rename only,
+ann-127,img-15,proposed,Man,converted,person,false,1024,768,322,0,382,149,"Gộp lớp con Man sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-128,img-15,baseline,Man,converted,person,false,1024,768,549,19,605,150,Naive class rename only,
+ann-128,img-15,proposed,Man,blocked,,true,1024,768,549,19,605,150,IsDepiction=1: non-physical depiction blocked,
+ann-129,img-15,baseline,Person,converted,person,false,1024,768,154,13,194,152,Naive class rename only,
+ann-129,img-15,proposed,Person,converted,person,false,1024,768,154,13,194,152,"Chuyển trực tiếp lớp Person sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-130,img-15,baseline,Person,converted,person,false,1024,768,213,91,254,154,Naive class rename only,
+ann-130,img-15,proposed,Person,converted,person,false,1024,768,213,91,254,154,"Chuyển trực tiếp lớp Person sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-131,img-16,baseline,Girl,converted,person,false,1024,768,0,86,110,763,Naive class rename only,
+ann-131,img-16,proposed,Girl,converted,person,false,1024,768,0,86,110,763,"Gộp lớp con Girl sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-132,img-16,baseline,Girl,converted,person,false,1024,768,931,139,998,283,Naive class rename only,
+ann-132,img-16,proposed,Girl,converted,person,false,1024,768,931,139,998,283,"Gộp lớp con Girl sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-133,img-16,baseline,Person,converted,person,false,1024,768,0,34,1024,768,Naive class rename only,
+ann-133,img-16,proposed,Person,blocked,,true,1024,768,0,34,1024,768,IsDepiction=1: non-physical depiction blocked,
+ann-134,img-16,baseline,Woman,converted,person,false,1024,768,0,88,109,768,Naive class rename only,
+ann-134,img-16,proposed,Woman,converted,person,false,1024,768,0,88,109,768,"Gộp lớp con Woman sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-135,img-16,baseline,Woman,converted,person,false,1024,768,722,147,1024,768,Naive class rename only,
+ann-135,img-16,proposed,Woman,converted,person,false,1024,768,722,147,1024,768,"Gộp lớp con Woman sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-136,img-16,baseline,Woman,converted,person,false,1024,768,936,139,997,282,Naive class rename only,
+ann-136,img-16,proposed,Woman,converted,person,false,1024,768,936,139,997,282,"Gộp lớp con Woman sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-137,img-17,baseline,Girl,converted,person,false,1024,1024,85,275,919,1024,Naive class rename only,
+ann-137,img-17,proposed,Girl,converted,person,false,1024,1024,85,275,919,1024,"Gộp lớp con Girl sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-138,img-17,baseline,Girl,converted,person,false,1024,1024,104,122,312,473,Naive class rename only,
+ann-138,img-17,proposed,Girl,blocked,,true,1024,1024,104,122,312,473,IsDepiction=1: non-physical depiction blocked,
+ann-139,img-17,baseline,Man,converted,person,false,1024,1024,0,403,808,1024,Naive class rename only,
+ann-139,img-17,proposed,Man,review,,true,1024,1024,0,403,808,1024,IsGroupOf=1: crowd/group region marked ignore,
+ann-140,img-17,baseline,Woman,converted,person,false,1024,1024,87,270,917,1022,Naive class rename only,
+ann-140,img-17,proposed,Woman,converted,person,false,1024,1024,87,270,917,1022,"Gộp lớp con Woman sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-141,img-18,baseline,Girl,converted,person,false,1024,481,23,81,332,481,Naive class rename only,
+ann-141,img-18,proposed,Girl,converted,person,false,1024,481,23,81,332,481,"Gộp lớp con Girl sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-142,img-18,baseline,Girl,converted,person,false,1024,481,214,47,368,429,Naive class rename only,
+ann-142,img-18,proposed,Girl,converted,person,false,1024,481,214,47,368,429,"Gộp lớp con Girl sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-143,img-18,baseline,Man,converted,person,false,1024,481,715,61,1005,481,Naive class rename only,depiction
+ann-143,img-18,proposed,Man,blocked,,true,1024,481,715,61,1005,481,IsDepiction=1: non-physical depiction blocked,depiction
+ann-143,img-18,expected,Man,blocked,,false,1024,481,,,,,"Đối tượng lớp con Man có IsDepiction=1 (ảnh/tranh minh họa), không phải người thật",depiction
+ann-144,img-18,baseline,Person,converted,person,false,1024,481,24,10,1009,481,Naive class rename only,
+ann-144,img-18,proposed,Person,blocked,,true,1024,481,24,10,1009,481,IsDepiction=1: non-physical depiction blocked,
+ann-145,img-18,baseline,Woman,converted,person,false,1024,481,27,82,327,480,Naive class rename only,
+ann-145,img-18,proposed,Woman,blocked,,true,1024,481,27,82,327,480,IsDepiction=1: non-physical depiction blocked,
+ann-146,img-18,baseline,Woman,converted,person,false,1024,481,214,51,371,425,Naive class rename only,
+ann-146,img-18,proposed,Woman,blocked,,true,1024,481,214,51,371,425,IsDepiction=1: non-physical depiction blocked,
+ann-147,img-18,baseline,Woman,converted,person,false,1024,481,352,110,603,428,Naive class rename only,
+ann-147,img-18,proposed,Woman,blocked,,true,1024,481,352,110,603,428,IsDepiction=1: non-physical depiction blocked,
+ann-148,img-18,baseline,Woman,converted,person,false,1024,481,570,13,803,428,Naive class rename only,
+ann-148,img-18,proposed,Woman,blocked,,true,1024,481,570,13,803,428,IsDepiction=1: non-physical depiction blocked,
+ann-149,img-19,baseline,Bus,converted,Bus,false,1024,681,0,259,157,404,Naive class rename only,out_of_scope_class
+ann-149,img-19,proposed,Bus,blocked,,false,1024,681,0,259,157,404,Xe buýt công cộng không thuộc phạm vi ô tô con chở khách (car) theo target_guideline_v1,out_of_scope_class
+ann-149,img-19,expected,Bus,blocked,,false,1024,681,,,,,Lớp Bus chạm biên (IsTruncated=1) ngoài phạm vi lớp đích car,out_of_scope_class
+ann-150,img-19,baseline,Bus,converted,Bus,false,1024,681,235,256,664,432,Naive class rename only,
+ann-150,img-19,proposed,Bus,blocked,,false,1024,681,235,256,664,432,Xe buýt công cộng không thuộc phạm vi ô tô con chở khách (car) theo target_guideline_v1,
+ann-151,img-19,baseline,Bus,converted,Bus,false,1024,681,658,265,911,354,Naive class rename only,
+ann-151,img-19,proposed,Bus,blocked,,false,1024,681,658,265,911,354,Xe buýt công cộng không thuộc phạm vi ô tô con chở khách (car) theo target_guideline_v1,
+ann-152,img-19,baseline,Car,converted,car,false,1024,681,0,347,190,509,Naive class rename only,boundary_car
+ann-152,img-19,proposed,Car,converted,car,false,1024,681,0,347,190,509,"Chuyển trực tiếp lớp Car sang car khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",boundary_car
+ann-152,img-19,expected,Car,converted,car,false,1024,681,0,347,190,509,"Ô tô thật chạm biên trái x1=0, hợp lệ trong [0,W]x[0,H] (>=4px) -> chuyển trực tiếp sang car",boundary_car
+ann-153,img-19,baseline,Car,converted,car,false,1024,681,311,353,609,512,Naive class rename only,
+ann-153,img-19,proposed,Car,converted,car,false,1024,681,311,353,609,512,"Chuyển trực tiếp lớp Car sang car khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-154,img-19,baseline,Car,converted,car,false,1024,681,552,356,979,675,Naive class rename only,
+ann-154,img-19,proposed,Car,converted,car,false,1024,681,552,356,979,675,"Chuyển trực tiếp lớp Car sang car khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-155,img-19,baseline,Motorcycle,converted,Motorcycle,false,1024,681,308,428,455,594,Naive class rename only,out_of_scope_class
+ann-155,img-19,proposed,Motorcycle,blocked,,false,1024,681,308,428,455,594,"Xe máy hai bánh ngoài danh mục lớp đích (person, car) theo target_guideline_v1",out_of_scope_class
+ann-155,img-19,expected,Motorcycle,blocked,,false,1024,681,,,,,Lớp Motorcycle (xe máy hai bánh) ngoài phạm vi person/car,out_of_scope_class
+ann-156,img-19,baseline,Person,converted,person,false,1024,681,0,297,1024,559,Naive class rename only,group_of_person
+ann-156,img-19,proposed,Person,review,,true,1024,681,0,297,1024,559,IsGroupOf=1: crowd/group region marked ignore,group_of_person
+ann-156,img-19,expected,Person,review,,true,1024,681,0,297,1024,559,Đám đông người đi đường (IsGroupOf=1); tách thành vùng bỏ qua (ignore=true) và giữ tọa độ pixel,group_of_person
+ann-157,img-19,baseline,Taxi,converted,car,false,1024,681,0,347,190,514,Naive class rename only,subclass_taxi_boundary
+ann-157,img-19,proposed,Taxi,converted,car,false,1024,681,0,347,190,514,"Gộp lớp con Taxi (ô tô chở khách) sang car khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",subclass_taxi_boundary
+ann-157,img-19,expected,Taxi,converted,car,false,1024,681,0,347,190,514,"Lớp con Taxi chạm biên trái x1=0, không vi phạm cờ đặc biệt -> gộp sang lớp đích car",subclass_taxi_boundary
+ann-158,img-19,baseline,Taxi,converted,car,false,1024,681,314,339,651,512,Naive class rename only,inside_view
+ann-158,img-19,proposed,Taxi,blocked,,true,1024,681,314,339,651,512,IsInside=1: inside-object viewpoint blocked,inside_view
+ann-158,img-19,expected,Taxi,blocked,,false,1024,681,,,,,Lớp Taxi có cờ IsInside=1 (góc nhìn từ bên trong); chặn theo target_guideline_v1,inside_view
+ann-159,img-19,baseline,Taxi,converted,car,false,1024,681,552,356,980,678,Naive class rename only,
+ann-159,img-19,proposed,Taxi,converted,car,false,1024,681,552,356,980,678,"Gộp lớp con Taxi (ô tô chở khách) sang car khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-160,img-20,baseline,Bicycle,converted,Bicycle,false,1024,682,534,490,811,677,Naive class rename only,out_of_scope_group
+ann-160,img-20,proposed,Bicycle,review,,true,1024,682,534,490,811,677,IsGroupOf=1: crowd/group region marked ignore,out_of_scope_group
+ann-160,img-20,expected,Bicycle,blocked,,false,1024,682,,,,,Lớp Bicycle (kèm IsGroupOf=1) ngoài phạm vi lớp đích; chặn theo quy tắc lớp,out_of_scope_group
+ann-161,img-20,baseline,Girl,converted,person,false,1024,682,109,352,285,682,Naive class rename only,
+ann-161,img-20,proposed,Girl,converted,person,false,1024,682,109,352,285,682,"Gộp lớp con Girl sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-162,img-20,baseline,Person,converted,person,false,1024,682,0,148,20,253,Naive class rename only,
+ann-162,img-20,proposed,Person,blocked,,true,1024,682,0,148,20,253,IsDepiction=1: non-physical depiction blocked,
+ann-163,img-20,baseline,Person,converted,person,false,1024,682,0,435,68,513,Naive class rename only,
+ann-163,img-20,proposed,Person,converted,person,false,1024,682,0,435,68,513,"Chuyển trực tiếp lớp Person sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-164,img-20,baseline,Person,converted,person,false,1024,682,2,136,75,258,Naive class rename only,depiction
+ann-164,img-20,proposed,Person,blocked,,true,1024,682,2,136,75,258,IsDepiction=1: non-physical depiction blocked,depiction
+ann-164,img-20,expected,Person,blocked,,false,1024,682,,,,,"Đối tượng có IsDepiction=1 (ảnh in trên biển hiệu cửa hàng), không phải người thật",depiction
+ann-165,img-20,baseline,Woman,converted,person,false,1024,682,110,355,281,682,Naive class rename only,boundary_truncated_person
+ann-165,img-20,proposed,Woman,converted,person,false,1024,682,110,355,281,682,"Gộp lớp con Woman sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",boundary_truncated_person
+ann-165,img-20,expected,Woman,converted,person,false,1024,682,110,355,281,682,"Lớp con Woman bị cắt biên dưới y2=682=H (IsTruncated=1), hợp lệ -> gộp sang lớp đích person",boundary_truncated_person
+ann-166,img-21,baseline,Girl,converted,person,false,683,1024,139,258,400,678,Naive class rename only,
+ann-166,img-21,proposed,Girl,converted,person,false,683,1024,139,258,400,678,"Gộp lớp con Girl sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-167,img-21,baseline,Person,converted,person,false,683,1024,604,524,672,636,Naive class rename only,
+ann-167,img-21,proposed,Person,blocked,,true,683,1024,604,524,672,636,IsDepiction=1: non-physical depiction blocked,
+ann-168,img-21,baseline,Woman,converted,person,false,683,1024,0,365,56,695,Naive class rename only,
+ann-168,img-21,proposed,Woman,converted,person,false,683,1024,0,365,56,695,"Gộp lớp con Woman sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-169,img-21,baseline,Woman,converted,person,false,683,1024,115,91,411,1024,Naive class rename only,
+ann-169,img-21,proposed,Woman,converted,person,false,683,1024,115,91,411,1024,"Gộp lớp con Woman sang person khi IsGroupOf=0, IsDepiction=0, IsInside=0 và khung bao hợp lệ trong [0,W]x[0,H] (>=4px)",
+ann-170,img-21,baseline,Woman,converted,person,false,683,1024,541,616,683,908,Naive class rename only,group_of_subclass
+ann-170,img-21,proposed,Woman,review,,true,683,1024,541,616,683,908,IsGroupOf=1: crowd/group region marked ignore,group_of_subclass
+ann-170,img-21,expected,Woman,review,,true,683,1024,541,616,683,908,"Nhóm lớp con Woman (IsGroupOf=1, IsTruncated=1); ưu tiên cờ IsGroupOf -> review + ignore=true",group_of_subclass
+ann-171,img-22,baseline,Person,converted,person,false,1024,768,229,581,376,758,Naive class rename only,
+ann-171,img-22,proposed,Person,blocked,,true,1024,768,229,581,376,758,IsInside=1: inside-object viewpoint blocked,
+ann-172,img-22,baseline,Person,converted,person,false,1024,768,371,235,482,376,Naive class rename only,
+ann-172,img-22,proposed,Person,blocked,,true,1024,768,371,235,482,376,IsInside=1: inside-object viewpoint blocked,
+ann-173,img-22,baseline,Person,converted,person,false,1024,768,600,365,642,413,Naive class rename only,
+ann-173,img-22,proposed,Person,blocked,,true,1024,768,600,365,642,413,IsInside=1: inside-object viewpoint blocked,
+ann-174,img-22,baseline,Person,converted,person,false,1024,768,746,568,782,618,Naive class rename only,
+ann-174,img-22,proposed,Person,blocked,,true,1024,768,746,568,782,618,IsInside=1: inside-object viewpoint blocked,
+ann-175,img-22,baseline,Person,converted,person,false,1024,768,794,606,1022,768,Naive class rename only,multi_flag_all
+ann-175,img-22,proposed,Person,blocked,,true,1024,768,794,606,1022,768,IsInside=1: inside-object viewpoint blocked,multi_flag_all
+ann-175,img-22,expected,Person,blocked,,false,1024,768,,,,,"Đa cờ IsGroupOf=1, IsDepiction=1, IsInside=1 (nhóm tượng nhỏ trong tủ kính); ưu tiên chặn vì không phải người thật",multi_flag_all

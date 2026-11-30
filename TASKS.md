@@ -6,9 +6,9 @@
 
 | Vai trò | MSSV - Họ và tên | GitHub Username | Nhánh làm việc chính |
 | :--- | :--- | :--- | :--- |
-| **Lead (TV1)** | `2A202603046 - Vũ Văn Đằng` | `dawn2819` | `feat/tv2-pipeline-code` *(hoặc đổi vai trò tùy thống nhất)* |
-| **Thành viên 2** | `2A202603096 - Đinh Hồng Hải` | `DHHai` | `feat/tv1-data-manifest` |
-| **Thành viên 3** | `2A202603093 - Bùi Thảo Linh` | `buitlinhcv-alt` | `feat/tv3-eval-report` |
+| **Lead (Công việc 2)** | `2A202603046 - Vũ Văn Đằng` | `dawn2819` | `feat/tv2-pipeline-code` |
+| **Thành viên 2 (Công việc 1)** | `2A202603096 - Đinh Hồng Hải` | `DHHai313` | `feat/tv1-data-manifest` |
+| **Thành viên 3 (Công việc 3)** | `2A202603093 - Bùi Thảo Linh` | `buitlinhcv-alt` | `feat/tv3-eval-report` |
 
 *(Ghi chú: Cả nhóm thống nhất xem ai nhận vai trò 1/2/3 ở dưới rồi điền tên vào bảng trên và `README.md` trước khi bắt đầu).*
 
@@ -31,12 +31,12 @@
   - File chốt `expected` cho ca biên (ví dụ `data/expected_edge_cases.csv` hoặc điền phần `expected` vào `evidence/annotations.csv`)
   - Mục **Dữ liệu và quyền sử dụng** trong `README.md`
 - **Checklist hoàn thành:**
-  - [ ] Chạy `python src/fetch_openimages_sample.py` (hoặc script chọn mẫu) để lấy ~20–25 ảnh từ Open Images V7 Validation.
-  - [ ] Tách `role=dev` (khoảng 6–8 ảnh) và `role=pool` (khoảng 12–17 ảnh) sao cho **không có cùng `group_id` (`Author`) xuất hiện ở cả hai tập**.
-  - [ ] Kiểm tra kỹ giấy phép từng ảnh (`CC BY 2.0`), điền đủ `data_manifest.csv` (lưu ý `group_id` trong manifest là mã tác giả/cảnh, không phải `03046`).
-  - [ ] Điền đầy đủ `evidence/mapping.csv` (ít nhất 2 lớp đích: `person`, `car` + các lớp `review`/`blocked`).
-  - [ ] Chốt trước đáp án `method=expected` và `case_tag` cho tối thiểu 10–15 ca biên trên `pool` (độc lập trước khi chạy `proposed`).
-  - [ ] Viết mục **Dữ liệu và quyền sử dụng** trong `README.md`.
+  - [x] Chạy `python src/fetch_openimages_sample.py` (hoặc script chọn mẫu) để lấy ~20–25 ảnh từ Open Images V7 Validation.
+  - [x] Tách `role=dev` (khoảng 6–8 ảnh) và `role=pool` (khoảng 12–17 ảnh) sao cho **không có cùng `group_id` (`Author`) xuất hiện ở cả hai tập**.
+  - [x] Kiểm tra kỹ giấy phép từng ảnh (`CC BY 2.0`), điền đủ `data_manifest.csv` (lưu ý `group_id` trong manifest là mã tác giả/cảnh, không phải `03046`).
+  - [x] Điền đầy đủ `evidence/mapping.csv` (ít nhất 2 lớp đích: `person`, `car` + các lớp `review`/`blocked`).
+  - [x] Chốt trước đáp án `method=expected` và `case_tag` cho tối thiểu 10–15 ca biên trên `pool` (độc lập trước khi chạy `proposed`).
+  - [x] Viết mục **Dữ liệu và quyền sử dụng** trong `README.md`.
 
 ---
 
@@ -48,12 +48,12 @@
   - Phần `baseline` và `proposed` trong `evidence/annotations.csv`
   - Mục **Cài đặt và chạy lại** trong `README.md`
 - **Checklist hoàn thành:**
-  - [ ] Hoàn thiện `run_baseline` trong `src/convert_labels.py` (chỉ đổi tên lớp ngây thơ).
-  - [ ] Phát triển và tinh chỉnh `run_proposed` **chỉ trên tập `dev`** (quy đổi normalized `[0,1]` $\rightarrow$ `xyxy_pixel`, kiểm tra `Rotation`, cắt/chặn box ngoài khung `[0, W] x [0, H]`, tách `IsGroupOf`/`IsDepiction`/`IsInside` thành `review`/`blocked` + `ignore=true`).
-  - [ ] Khóa code và chạy **1 lần** trên tập `pool` để xuất `evidence/annotations.csv` (ghép cùng `expected` của TV1).
-  - [ ] Chạy **Thử thách bổ sung (Ablation Study):** so sánh `baseline`, `only_semantic`, `only_geometry`, `proposed` và thử `tolerance_px` (`0px` vs `2px`) trên `dev`, xuất `evidence/ablation_summary.csv`.
-  - [ ] Sinh 3–5 ảnh chồng box trong `outputs/overlays/` (chỉ dùng ảnh `share_allowed=yes`).
-  - [ ] Chạy `python src/validate_submission.py` và `pytest` đảm bảo pass 100%, viết mục **Cài đặt và chạy lại**.
+  - [x] Hoàn thiện `run_baseline` trong `src/convert_labels.py` (chỉ đổi tên lớp ngây thơ).
+  - [x] Phát triển và tinh chỉnh `run_proposed` **chỉ trên tập `dev`** (quy đổi normalized `[0,1]` $\rightarrow$ `xyxy_pixel`, kiểm tra `Rotation`, cắt/chặn box ngoài khung `[0, W] x [0, H]`, tách `IsGroupOf`/`IsDepiction`/`IsInside` thành `review`/`blocked` + `ignore=true`).
+  - [x] Khóa code và chạy **1 lần** trên tập `pool` để xuất `evidence/annotations.csv` (ghép cùng `expected` của TV1).
+  - [x] Chạy **Thử thách bổ sung (Ablation Study):** so sánh `baseline`, `only_semantic`, `only_geometry`, `proposed` và thử `tolerance_px` (`0px` vs `2px`) trên `dev`, xuất `evidence/ablation_summary.csv`.
+  - [x] Sinh 3–5 ảnh chồng box trong `outputs/overlays/` (chỉ dùng ảnh `share_allowed=yes`).
+  - [x] Chạy `python src/validate_submission.py` và `pytest` đảm bảo pass 100%, viết mục **Cài đặt và chạy lại**.
 
 ---
 
@@ -62,11 +62,11 @@
   - `submission.json` (cập nhật `status="completed"` và các trường `protocol` cuối cùng)
   - Mục **Vấn đề và nghiên cứu**, **Đối chứng và kết quả**, **Phân tích lỗi và bước tiếp theo**, **Thử thách bổ sung**, **Demo và đóng góp** trong `README.md`
 - **Checklist hoàn thành:**
-  - [ ] Đọc và trích dẫn ít nhất 1 tài liệu kỹ thuật đáng tin cậy (ví dụ: Open Images V4/V7 *Kuznetsova et al., 2020*, COCO *Lin et al., 2014*, hoặc PASCAL VOC *Everingham et al., 2015*) để giải thích giả thuyết & quy chuẩn nhãn.
-  - [ ] Tính toàn bộ chỉ số đối chứng có **tử số và mẫu số** (số ca `converted`/`review`/`blocked`, lỗi hình học bắt được, tỷ lệ ca biên khớp `expected` của `baseline` vs `proposed`).
-  - [ ] Chọn và phân tích sâu ít nhất **1 ca đúng** và **1 ca sai / giới hạn** của `proposed` (kèm ảnh minh họa trong `outputs/overlays/`).
-  - [ ] Hoàn thiện bảng **Thử thách bổ sung** từ kết quả ablation của TV2.
-  - [ ] Rà soát chéo toàn bộ tệp nộp theo rubric chấm điểm, đổi `status` $\rightarrow$ `"completed"` trong `submission.json`, chốt bản nộp trên nhánh `main`.
+  - [x] Đọc và trích dẫn ít nhất 1 tài liệu kỹ thuật đáng tin cậy (ví dụ: Open Images V4/V7 *Kuznetsova et al., 2020*, COCO *Lin et al., 2014*, hoặc PASCAL VOC *Everingham et al., 2015*) để giải thích giả thuyết & quy chuẩn nhãn.
+  - [x] Tính toàn bộ chỉ số đối chứng có **tử số và mẫu số** (số ca `converted`/`review`/`blocked`, lỗi hình học bắt được, tỷ lệ ca biên khớp `expected` của `baseline` vs `proposed`).
+  - [x] Chọn và phân tích sâu ít nhất **1 ca đúng** và **1 ca sai / giới hạn** của `proposed` (kèm ảnh minh họa trong `outputs/overlays/`).
+  - [x] Hoàn thiện bảng **Thử thách bổ sung** từ kết quả ablation của TV2.
+  - [x] Rà soát chéo toàn bộ tệp nộp theo rubric chấm điểm, đổi `status` $\rightarrow$ `"completed"` trong `submission.json`, chốt bản nộp trên nhánh `main`.
 
 ---
 
