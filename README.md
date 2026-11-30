@@ -7,8 +7,8 @@ Chuyển nhãn sang quy tắc của bộ dữ liệu đích và kiểm tra cả 
 - **Group ID:** `03046`
 - **Tên nhóm:** `heheheheh`
 - **Nhóm trưởng (Lead):** `2A202603046 - Vũ Văn Đằng`
-- **Thành viên 2:** `[Điền MSSV - Họ và tên]`
-- **Thành viên 3:** `[Điền MSSV - Họ và tên]`
+- **Thành viên 2:** `2A202603096 - Đinh Hồng Hải`
+- **Thành viên 3:** `2A202603093 - Bùi Thảo Linh`
 - **Kho lưu trữ (GitHub):** [dawn2819/K5-L2-Day16-03046-E](https://github.com/dawn2819/K5-L2-Day16-03046-E)
 
 > **Tài liệu phối hợp nhóm (đọc trước khi commit):**
