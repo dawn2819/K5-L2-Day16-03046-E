@@ -62,11 +62,11 @@
   - `submission.json` (cập nhật `status="completed"` và các trường `protocol` cuối cùng)
   - Mục **Vấn đề và nghiên cứu**, **Đối chứng và kết quả**, **Phân tích lỗi và bước tiếp theo**, **Thử thách bổ sung**, **Demo và đóng góp** trong `README.md`
 - **Checklist hoàn thành:**
-  - [ ] Đọc và trích dẫn ít nhất 1 tài liệu kỹ thuật đáng tin cậy (ví dụ: Open Images V4/V7 *Kuznetsova et al., 2020*, COCO *Lin et al., 2014*, hoặc PASCAL VOC *Everingham et al., 2015*) để giải thích giả thuyết & quy chuẩn nhãn.
-  - [ ] Tính toàn bộ chỉ số đối chứng có **tử số và mẫu số** (số ca `converted`/`review`/`blocked`, lỗi hình học bắt được, tỷ lệ ca biên khớp `expected` của `baseline` vs `proposed`).
-  - [ ] Chọn và phân tích sâu ít nhất **1 ca đúng** và **1 ca sai / giới hạn** của `proposed` (kèm ảnh minh họa trong `outputs/overlays/`).
-  - [ ] Hoàn thiện bảng **Thử thách bổ sung** từ kết quả ablation của TV2.
-  - [ ] Rà soát chéo toàn bộ tệp nộp theo rubric chấm điểm, đổi `status` $\rightarrow$ `"completed"` trong `submission.json`, chốt bản nộp trên nhánh `main`.
+  - [x] Đọc và trích dẫn ít nhất 1 tài liệu kỹ thuật đáng tin cậy (ví dụ: Open Images V4/V7 *Kuznetsova et al., 2020*, COCO *Lin et al., 2014*, hoặc PASCAL VOC *Everingham et al., 2015*) để giải thích giả thuyết & quy chuẩn nhãn.
+  - [x] Tính toàn bộ chỉ số đối chứng có **tử số và mẫu số** (số ca `converted`/`review`/`blocked`, lỗi hình học bắt được, tỷ lệ ca biên khớp `expected` của `baseline` vs `proposed`).
+  - [x] Chọn và phân tích sâu ít nhất **1 ca đúng** và **1 ca sai / giới hạn** của `proposed` (kèm ảnh minh họa trong `outputs/overlays/`).
+  - [x] Hoàn thiện bảng **Thử thách bổ sung** từ kết quả ablation của TV2.
+  - [x] Rà soát chéo toàn bộ tệp nộp theo rubric chấm điểm, đổi `status` $\rightarrow$ `"completed"` trong `submission.json`, chốt bản nộp trên nhánh `main`.
 
 ---
 

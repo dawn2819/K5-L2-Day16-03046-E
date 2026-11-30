@@ -2,7 +2,7 @@
   "schema": "day16-codex-v1",
   "group_id": "03046",
   "track": "E",
-  "status": "draft",
+  "status": "completed",
   "protocol": {
     "pool": "openimages-v7-validation-ccby2-subset",
     "evaluation_unit": "annotation",
@@ -14,10 +14,18 @@
       "name": "Ánh xạ ngữ nghĩa, tách vùng bỏ qua và kiểm tra hình học khung bao",
       "seed": null
     },
-    "split_rule": "Tách tập dev và tập pool độc lập theo tác giả/phiên ảnh (Author/group_id); khóa rule trên dev trước khi chạy đánh giá trên pool.",
-    "verification_rule": "Chốt trước nhãn kỳ vọng (expected) cho các ca biên trên tập pool theo quy tắc đích trước khi chạy đối chứng và vẽ ảnh chồng box.",
+    "split_rule": "Tách độc lập theo Author/group_id (seed chọn mẫu = 16, 0 trùng lặp tác giả): 7 ảnh dev (71 nhãn) dùng tinh chỉnh rule & chạy ablation, 15 ảnh pool (104 nhãn) dùng đánh giá đối chứng 1 lần sau khi khóa code.",
+    "verification_rule": "TV1 chốt trước 22 ca biên expected trên 10 ảnh pool tại data/expected_edge_cases.csv theo target_guideline.md trước khi TV2 chạy khóa proposed trên pool và xuất 5 ảnh overlay tại outputs/overlays/.",
     "tolerance_px": 0,
-    "target_guideline": "Quy tắc nhãn đích v1 (xem configs/target_guideline.md): tọa độ xyxy_pixel trong [0, W] x [0, H], tối thiểu 2 lớp đích (person, car), tách vùng IsGroupOf/IsDepiction/IsInside.",
+    "min_box_px": 4,
+    "min_area_keep_ratio": 0.5,
+    "target_classes": [
+      "person",
+      "car"
+    ],
+    "ablation_split": "dev",
+    "eval_split": "pool",
+    "target_guideline": "Quy tắc nhãn đích v1 (xem configs/target_guideline.md & evidence/mapping.csv): tọa độ xyxy_pixel trong [0, W] x [0, H], kích thước >= 4px, 2 lớp đích (person, car), tách IsGroupOf=1 -> review (ignore=true), chặn IsDepiction=1 / IsInside=1 và lớp ngoài phạm vi.",
     "box_coordinates": "xyxy_pixel"
   }
 }
